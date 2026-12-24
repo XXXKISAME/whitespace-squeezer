@@ -1,0 +1,1 @@
+{"description":"Fastest Node whitespace normalizer: compress space/tab runs, trim lines, preserve line structure","engines":{"node":">=22"},"license":"MIT","main":"main.js","name":"whitespace-squeezer","scripts":{"bench":"node bench.js","test":"node test.js"},"version":"1.0.0"}
